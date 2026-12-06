@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07110e" />
+    <meta name="description" content="Play Snake in your browser. Eat fruit, grow longer, and beat your best score." />
+    <title>Snake — Neon Arcade</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <header><a class="wordmark" href="/">SNAKE<span>.</span></a><span class="online"><i></i> ARCADE MODE</span></header>
+      <section class="game-card">
+        <div class="game-top"><div><div class="eyebrow">CLASSIC ARCADE · 001</div><h1>Snake<span>.</span></h1><p>One more bite. One more point.</p></div><div class="score-box"><span>BEST</span><strong id="best-score">00</strong></div></div>
+        <div class="stats"><div><span>SCORE</span><strong id="score">00</strong></div><div><span>SPEED</span><strong id="speed">1×</strong></div><div><span>STATUS</span><strong id="status">READY</strong></div></div>
+        <div class="board-wrap"><canvas id="game" width="480" height="360" aria-label="Snake game board"></canvas><div id="overlay" class="overlay"><div class="overlay-icon">▶</div><h2>Ready to play?</h2><p>Use arrow keys or WASD to move</p><button id="start-button">Start game <span>→</span></button></div></div>
+        <div class="controls-row"><span>MOVE <b>↑ ↓ ← →</b> OR <b>W A S D</b></span><button id="pause-button" class="quiet-button" type="button">Pause <kbd>Space</kbd></button><button id="restart-button" class="quiet-button" type="button">Restart <kbd>R</kbd></button></div>
+        <div class="touch-controls" aria-label="Touch movement controls"><button data-dir="up" aria-label="Move up">↑</button><div><button data-dir="left" aria-label="Move left">←</button><button data-dir="down" aria-label="Move down">↓</button><button data-dir="right" aria-label="Move right">→</button></div></div>
+      </section>
+      <footer>Built for a quick break <span>·</span> Your best score stays on this device</footer>
+    </main>
+    <script src="game.js" defer></script>
+  </body>
+</html>
